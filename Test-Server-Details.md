@@ -28,5 +28,5 @@ By default the server binds to localhost on port 8000
 
 ### Run Commands
 Run the server with default configuration with the following command
-To run the server run: `MainServer.py`
+To run the server run: `MainServer.py` [here](https://github.com/asn10038/4182-Fuzzer/blob/master/Code/MainServer.py)
 * `python MainServer.py [path/to/pattern_file]`
