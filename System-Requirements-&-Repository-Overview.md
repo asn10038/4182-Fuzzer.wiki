@@ -28,5 +28,5 @@ For reference the repository contains sample files required to run everything. T
 *  `pattern.txt` -- pattern file read by the test server that specifies what is an invalid and valid payload
 *  `payload.txt` -- a small sample payload used by the ip and tcp layer fuzzers
 *  `test.txt` -- a collection of tcp layer custom tests
-
+*  `config.yml` -- a sample configuration file for all testing layers 
 Sample Files can be found [here](https://github.com/asn10038/4182-Fuzzer/tree/master/SampleFiles)
