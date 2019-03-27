@@ -11,6 +11,7 @@
 
 ### Quickstart Steps
 1. Use ifconfig to figure out server’s IP address
-2. Use command line parameters -s server_ip_addr (Note that localhost does not work)
-3. Run python MainServer.py pattern_file -s server_ip_addr
+2. Run `python MainServer.py pattern_file -s server_ip_addr`
+3. Use command line parameters`python Main.py -s [server_ip_addr]` (Note that localhost does not work)
+
 
