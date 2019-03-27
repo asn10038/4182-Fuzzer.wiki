@@ -11,7 +11,7 @@ The configuration options are as follows:
 * `maxPayloadSize` -- The maximum payload size
 * `payloadFilePath` -- A file path containing the custom tests
 
-#### Design Decisions
+### Design Decisions
 * To send fixed sized payloads rather than varied sized payloads set the minimum and the maximum payload size to the same number
 * There is a maximum payload size of 1000 bytes, but that is checked at run time and any payloads over the maximum length will just be ignored and a warning message is displayed
 * If the payloadFilePath option is set the other options will be ignored
@@ -31,4 +31,10 @@ As noted earlier if custom tests are specified it will ignore other configuratio
 
 The file will read bytes in hex format line by line. It is recommended that the payloads are entered without spaces but can be either capital or lower case letters. 
 Some spaces will be tolerated. Please see the sample config file [here](https://github.com/asn10038/4182-Fuzzer/blob/master/SampleFiles/application_layer.txt)
+
+Only up to 1024 tests may be specified in a single file
+
+### Command line invocation
+* `sudo python3 Main.py app server_ip_addr server_port [-s client_ip_addr] [-t client_port]`
+
 
