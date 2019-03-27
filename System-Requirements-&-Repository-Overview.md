@@ -3,7 +3,7 @@
 ## System Requirements / Depedencies
 * Python 3.6 and later
 * Scapy v2.x
-
+* PyYAML v5.1 and later
 ## System Overview & repository contents
 The system consists of 4 parts outlined below with relevant design decisions and implementation details. Subsequent pages of documentation contain specifics for each part
 
