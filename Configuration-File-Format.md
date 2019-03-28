@@ -34,11 +34,11 @@ If the field is listed it will be fuzzed. If not it won't be fuzzed
 
 #### tcp_fields
 The tcp_fields section determines what sections will be fuzzed of the TCP header. Available options are the following
- * seq -- sequence number
- * ack -- acknowledgment number (if ACK is set)
- * dataofs -- data offset
- * reserved
- * flags -- NS|CWR|ECE|URG|ACK|PSH|RST|SYN|FIN
- * window -- window size
- * urgptr -- urgent pointer (if URG is set)
+ * `seq` -- sequence number
+ * `ack` -- acknowledgment number (if ACK is set)
+ * `dataofs` -- data offset
+ * `reserved` -- set reserved flag
+ * `flags` -- NS|CWR|ECE|URG|ACK|PSH|RST|SYN|FIN
+ * `window` -- window size
+ * `urgptr` -- urgent pointer (if URG is set)
 If the field is listed it will be fuzzed. If not it won't be fuzzed
