@@ -16,7 +16,7 @@
 4. For more options, run `python Main.py --help`.
 
 ### Quickstart Steps (Server)
-1. Use `ifconfig` to figure out server’s IP address
+1. Use `ifconfig` to figure out server’s IP address.
 2. Set the server's IP address correctly with the command line option `-s <server_ip_addr>`. The default configuration uses `localhost`, but this will NOT work, because `localhost` uses the loopback interface.
 3. Run server: `python MainServer.py <pattern_file> [-s server_ip_addr] [-p server_port]`.
 4. For more options, run `python MainServer.py --help`.
