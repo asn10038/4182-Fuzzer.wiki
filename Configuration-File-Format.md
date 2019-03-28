@@ -5,6 +5,7 @@
 * In YML format sections are denoted by tabs
 * lists are denoted by `-` characters
 * name value pairs are denoted by `name`:`value`
+* In the config file there are 2 major sections `advanced` and `basics`. Within advanced there are many subsections outlined below.
 
 ### Basic Configuration Section
 The basic section section consists of the following options: 
