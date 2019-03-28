@@ -2,6 +2,9 @@
 --- 
 ### Overview
 * The configuration is of yml format and requires the PyYML library to parse
+* In YML format sections are denoted by tabs
+* lists are denoted by `-` characters
+* name value pairs are denoted by `name`:`value`
 
 ### Basic Configuration Section
 The basic section section consists of the following options: 
@@ -17,7 +20,7 @@ The basic section section consists of the following options:
 All default values are the same as appear in the sample config file [here](https://github.com/asn10038/4182-Fuzzer/blob/master/Code/config.yml) except for max_tests_custom which defaults to 1024
 
 ### Advanced Configuration
-The advanced configuration determines settings for each kind of fuzzer
+The advanced configuration determines settings for each kind of fuzzer. The sections below must be subsections in the yml file of advanced.
 
 #### ip_fields
 The ip_fields section determines what sections will be fuzzed of the IP Header. Options are the following
@@ -42,3 +45,12 @@ The tcp_fields section determines what sections will be fuzzed of the TCP header
  * `window` -- window size
  * `urgptr` -- urgent pointer (if URG is set)
 If the field is listed it will be fuzzed. If not it won't be fuzzed
+
+#### app_layer
+* `numTests` -- the number of tests to run
+* `minPayloadSize` -- The minimum payload size to send
+* `maxPayloadSize` -- The maximum payload size to send
+* `payloadFilePath` -- File to read with custom payloads
+
+#### sniffer_timeout
+* sets how long the fuzzer will listen without receiving a response from the server
