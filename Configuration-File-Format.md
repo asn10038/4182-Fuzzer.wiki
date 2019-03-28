@@ -12,3 +12,33 @@ The basic section section consists of the following options:
 * `test_file` -- the file containing the tests to be run. Only read in custom mode
 * `max_tests_default` -- max number of values to try for a field in default mode
 * `max_tests_custom` -- max number of tests to run from a file in custom mode
+
+### Default Values
+All default values are the same as appear in the sample config file [here](https://github.com/asn10038/4182-Fuzzer/blob/master/Code/config.yml) except for max_tests_custom which defaults to 1024
+
+### Advanced Configuration
+The advanced configuration determines settings for each kind of fuzzer
+
+#### ip_fields
+The ip_fields section determines what sections will be fuzzed of the IP Header. Options are the following
+* `version`
+* `ihl` # internet header length
+* `tos` # type of service
+* `len` # total length
+* `id` # identification
+* `flags` # 0|DF|MF
+* `frag` # fragment offset
+* `ttl` # time to live
+* `proto` # protocol
+If the field is listed it will be fuzzed. If not it won't be fuzzed
+
+#### tcp_fields
+The tcp_fields section determines what sections will be fuzzed of the TCP header. Available options are the following
+ * seq -- sequence number
+ * ack -- acknowledgment number (if ACK is set)
+ * dataofs -- data offset
+ * reserved
+ * flags -- NS|CWR|ECE|URG|ACK|PSH|RST|SYN|FIN
+ * window -- window size
+ * urgptr -- urgent pointer (if URG is set)
+If the field is listed it will be fuzzed. If not it won't be fuzzed
