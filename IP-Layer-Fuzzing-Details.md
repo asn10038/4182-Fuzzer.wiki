@@ -27,4 +27,4 @@ Each line in the file represents a single fuzzed packet that will be sent.
 You can only specify up to 1024 tests in a single file.
 
 ### Configuration options
-You can specify which fields to fuzz in the configuration file. See the `ip_fields` section of the sample config file [here] (https://github.com/asn10038/4182-Fuzzer/blob/master/Code/config.yml)
+You can specify which fields to fuzz in the configuration file. See the `ip_fields` section of the sample config file [here](https://github.com/asn10038/4182-Fuzzer/blob/master/Code/config.yml)
